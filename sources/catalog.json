@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "id": "dgt",
+      "catalog": "https://ogcapi.dgterritorio.gov.pt/",
+      "status": "discovery_pending",
+      "layers": [
+        "CAOP",
+        "COS",
+        "CRUS",
+        "terrain",
+        "orthophotos"
+      ],
+      "license": "verify_per_dataset"
+    },
+    {
+      "id": "ip",
+      "status": "local_inputs",
+      "license": "redistribution_pending",
+      "layers": [
+        "railway",
+        "roads",
+        "stations"
+      ]
+    },
+    {
+      "id": "apa",
+      "status": "discovery_pending",
+      "layers": [
+        "hydrography",
+        "basins"
+      ],
+      "license": "verify_per_dataset"
+    }
+  ]
+}

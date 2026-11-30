@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "scope": "PT",
+  "regions": [
+    "PT-CONT",
+    "PT-20",
+    "PT-30"
+  ],
+  "sources": [
+    {
+      "id": "dgt-mdt-2m",
+      "region": "PT-CONT",
+      "kind": "terrain",
+      "resolutionM": 2,
+      "provider": "DGT",
+      "catalogUrl": "https://cdd.dgterritorio.gov.pt/dgt-fe/catalogos/colecoes",
+      "license": "CC-BY-4.0",
+      "status": "catalogued"
+    },
+    {
+      "id": "dgt-mdt-050m",
+      "region": "PT-CONT",
+      "kind": "terrain",
+      "resolutionM": 0.5,
+      "provider": "DGT",
+      "catalogUrl": "https://cdd.dgterritorio.gov.pt/dgt-fe/catalogos/colecoes",
+      "license": "CC-BY-4.0",
+      "status": "catalogued"
+    },
+    {
+      "id": "dgt-cos",
+      "region": "PT-CONT",
+      "kind": "land-cover",
+      "provider": "DGT",
+      "catalogUrl": "https://www.dgterritorio.gov.pt/dados-abertos",
+      "license": "CC-BY-4.0",
+      "status": "catalogued"
+    },
+    {
+      "id": "apa-hydro",
+      "region": "PT-CONT",
+      "kind": "hydrography",
+      "provider": "APA",
+      "catalogUrl": "https://sniambgeoogc.apambiente.pt/getogc/rest/services/SNIAmb/RdHidrografica_GeoCodificada/MapServer",
+      "license": null,
+      "status": "license-review"
+    },
+    {
+      "id": "azores-mdt",
+      "region": "PT-20",
+      "kind": "terrain",
+      "provider": "Governo dos Açores",
+      "catalogUrl": "https://sma.idea.azores.gov.pt/geonetwork/static/search?format=GeoTIFF",
+      "license": null,
+      "status": "license-review"
+    },
+    {
+      "id": "azores-cosa",
+      "region": "PT-20",
+      "kind": "land-cover",
+      "provider": "Governo dos Açores",
+      "catalogUrl": "https://idea.ambiente.azores.gov.pt/",
+      "license": null,
+      "status": "license-review"
+    },
+    {
+      "id": "azores-hydro",
+      "region": "PT-20",
+      "kind": "hydrography",
+      "provider": "Governo dos Açores",
+      "catalogUrl": "https://idea.ambiente.azores.gov.pt/",
+      "license": null,
+      "status": "license-review"
+    },
+    {
+      "id": "madeira-mdt",
+      "region": "PT-30",
+      "kind": "terrain",
+      "provider": "Governo Regional da Madeira",
+      "catalogUrl": "https://dados.gov.pt/pt/datasets/modelo-digital-do-terreno-mdt-da-ilha-da-madeira",
+      "license": null,
+      "status": "license-review"
+    },
+    {
+      "id": "madeira-cos",
+      "region": "PT-30",
+      "kind": "land-cover",
+      "provider": "Governo Regional da Madeira",
+      "catalogUrl": "https://geoportal-irig.madeira.gov.pt/",
+      "license": null,
+      "status": "license-review"
+    },
+    {
+      "id": "madeira-hydro",
+      "region": "PT-30",
+      "kind": "hydrography",
+      "provider": "Governo Regional da Madeira",
+      "catalogUrl": "https://geoportal-irig.madeira.gov.pt/",
+      "license": null,
+      "status": "license-review"
+    },
+    {
+      "id": "lneg-mdt30-pt-cont",
+      "region": "PT-CONT",
+      "kind": "terrain",
+      "resolutionM": 30,
+      "provider": "LNEG",
+      "catalogUrl": "https://sig.lneg.pt/server/rest/services/geoPortal/MDT30m/MapServer",
+      "license": null,
+      "status": "license-review",
+      "use": "screening-only"
+    },
+    {
+      "id": "lneg-mdt30-pt-20",
+      "region": "PT-20",
+      "kind": "terrain",
+      "resolutionM": 30,
+      "provider": "LNEG",
+      "catalogUrl": "https://sig.lneg.pt/server/rest/services/geoPortal/MDT30m/MapServer",
+      "license": null,
+      "status": "license-review",
+      "use": "screening-only"
+    },
+    {
+      "id": "lneg-mdt30-pt-30",
+      "region": "PT-30",
+      "kind": "terrain",
+      "resolutionM": 30,
+      "provider": "LNEG",
+      "catalogUrl": "https://sig.lneg.pt/server/rest/services/geoPortal/MDT30m/MapServer",
+      "license": null,
+      "status": "license-review",
+      "use": "screening-only"
+    }
+  ]
+}
